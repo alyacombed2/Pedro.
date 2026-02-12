@@ -1,0 +1,149 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Notícias Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Notícias Online</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Brasil</a>
+            <a href="#">Mundo</a>
+            <a href="#">Esportes</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <article class="noticia">
+            <h2>Homem é encontrado depois de 4 meses em situação precária</h2>
+            
+            <div class="imagem">
+                <img src="https://cdn.discordapp.com/attachments/705954734279753902/1471552512527171584/Imagem.jpg?ex=698f5993&is=698e0813&hm=b6565657c68fcf3fea4588d8581026a1f1bd27ca468ef1d2e2b08849fbc55c2e&" alt="Imagem da notícia">
+            </div>
+            
+            <p>
+                Pedro Henrique Do Pinho Guilherme é encontrado depois de 4 meses dentro do rio do Bicão, 20 quilos mais magro e comendo apenas miojo achado dentro do esgoto.
+            </p>
+
+            <button id="curtirBtn">Curtir 👍</button> <span id="curtidas">0 curtidas</span>
+        </article>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2026 Notícias Online - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html><style>/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #c00;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.noticia {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.noticia h2 {
+    color: #c00;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.imagem {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.imagem img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+.noticia p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Botão curtir */
+button {
+    background-color: #c00;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a00;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}</style><script>let curtidas = 0;
+
+const btn = document.getElementById("curtirBtn");
+const display = document.getElementById("curtidas");
+
+btn.addEventListener("click", () => {
+    curtidas++;
+    display.textContent = `${curtidas} curtida${curtidas > 1 ? "s" : ""}`;
+});</script>
